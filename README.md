@@ -94,12 +94,12 @@ Windchill factor: 25F
 30  
 -10        
 **Output:**  
-Current temperature: -10F
+Current temperature: -10F  
 Windchill factor: -39F  
 ### Q4 Test 3
 **Input:**  
 15  
 32         
-**Output:**
+**Output:**  
 Current temperature: 32F  
 Windchill factor: 21F  
