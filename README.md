@@ -1,5 +1,5 @@
 # CSCI124-EXAM1-DB
-GitHub Question Database for Exam 1
+GitHub Questions for Exam 1
 ## EXAM1Q1 Instructions - Wire Circle
 A piece of wire is to be bent in the form of a circle to put around a picture frame.
 
